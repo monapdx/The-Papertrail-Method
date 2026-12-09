@@ -48,12 +48,12 @@ Readers discover the world and its characters by following the traces they leave
 
 | **CATEGORY**          | **CONTENT TYPES**                                                               |
 | --------------------- | ------------------------------------------------------------------------------- |
-| **[PUBLICATION](Content-Categories/PUBLICATION.md)**   | **[ADVERTISEMENT](Content-Types/ADVERTISEMENT.md)**, **[EPISODE](Content-Types/EPISODE.md)**, **[INTERVIEW](Content-Types/INTERVIEW.md)**                       |
-| **[COMMUNICATION](Content-Categories/COMMUNICATION.md)** | **[CHAT](Content-Types/CHAT.md)**, **[EMAIL](Content-Types/EMAIL.md)**, **[SUBMISSION](Content-Types/SUBMISSION.md)**                                 |
-| **[IDENTITY](Content-Categories/IDENTITY.md)**      | **[CHARACTER](Content-Types/CHARACTER.md)**, **[ORGANIZATION](Content-Types/ORGANIZATION.md)**                                         |
-| **[INTERACTIVE](Content-Categories/INTERACTIVE.md)**   | **[FORM](Content-Types/FORM.md)**                                                                    |
-| **[COLLECTION](Content-Categories/COLLECTION.md)**    | **[ACCOUNT](Content-Types/ACCOUNT.md)**, **[THREAD](Content-Types/THREAD.md)**                                                 |
-| **[ARTIFACT](Content-Categories/ARTIFACT.md)**      | **[BUSINESS CARD](Content-Types/BUSINESS%20CARD.md)**, **[DOCUMENT](Content-Types/DOCUMENT.md)**, **[FLOWCHART](Content-Types/FLOWCHART.md)**, **[SPREADSHEET](Content-Types/SPREADSHEET.md)**, **[MESSAGE](Content-Types/MESSAGE.md)**, **[RECEIPT](Content-Types/RECEIPT.md)**, **[CALL](Content-Types/CALL.md)** |
+| **[𝐏𝐔𝐁𝐋𝐈𝐂𝐀𝐓𝐈𝐎𝐍](Content-Categories/PUBLICATION.md)**   | **[ADVERTISEMENT](Content-Types/ADVERTISEMENT.md)**, **[EPISODE](Content-Types/EPISODE.md)**, **[INTERVIEW](Content-Types/INTERVIEW.md)**                       |
+| **[𝐂𝐎𝐌𝐌𝐔𝐍𝐈𝐂𝐀𝐓𝐈𝐎𝐍](Content-Categories/COMMUNICATION.md)** | **[CHAT](Content-Types/CHAT.md)**, **[EMAIL](Content-Types/EMAIL.md)**, **[SUBMISSION](Content-Types/SUBMISSION.md)**                                 |
+| **[𝐈𝐃𝐄𝐍𝐓𝐈𝐓𝐘](Content-Categories/IDENTITY.md)**      | **[CHARACTER](Content-Types/CHARACTER.md)**, **[ORGANIZATION](Content-Types/ORGANIZATION.md)**                                         |
+| **[𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄](Content-Categories/INTERACTIVE.md)**   | **[FORM](Content-Types/FORM.md)**                                                                    |
+| **[𝐂𝐎𝐋𝐋𝐄𝐂𝐓𝐈𝐎𝐍](Content-Categories/COLLECTION.md)**    | **[ACCOUNT](Content-Types/ACCOUNT.md)**, **[THREAD](Content-Types/THREAD.md)**                                                 |
+| **[𝐀𝐑𝐓𝐈𝐅𝐀𝐂𝐓](Content-Categories/ARTIFACT.md)**      | **[BUSINESS CARD](Content-Types/BUSINESS%20CARD.md)**, **[DOCUMENT](Content-Types/DOCUMENT.md)**, **[FLOWCHART](Content-Types/FLOWCHART.md)**, **[SPREADSHEET](Content-Types/SPREADSHEET.md)**, **[MESSAGE](Content-Types/MESSAGE.md)**, **[RECEIPT](Content-Types/RECEIPT.md)**, **[CALL](Content-Types/CALL.md)** |
 |                       |                                                                                 |
 
 ## 𝐄𝐗𝐀𝐌𝐏𝐋𝐄𝐒
@@ -73,8 +73,8 @@ See how The Papertrail Method turns submissions, conversations, and organization
 
 Explore ways to implement The Papertrail Method with online platforms, desktop software, and supporting tools.
 
-- **[GitHub](Publishing-Platforms/GITHUB.md)** — Use repositories, issue forms, and projects to organize the story and its submissions.
-- **[Obsidian](Publishing-Platforms/Obsidian/OBSIDIAN.md)** — Build a local writing workspace with notes, folders, and plugin-powered forms.
-- **[Espanso](Publishing-Platforms/ESPANSO.md)** — Generate Markdown and HTML with text expansion, reusable triggers, and forms.
+- **[𝐆𝐈𝐓𝐇𝐔𝐁](Publishing-Platforms/GITHUB.md)** — Use repositories, issue forms, and projects to organize the story and its submissions.
+- **[𝐎𝐁𝐒𝐈𝐃𝐈𝐀𝐍](Publishing-Platforms/Obsidian/OBSIDIAN.md)** — Build a local writing workspace with notes, folders, and plugin-powered forms.
+- **[𝐄𝐒𝐏𝐀𝐍𝐒𝐎](Publishing-Platforms/ESPANSO.md)** — Generate Markdown and HTML with text expansion, reusable triggers, and forms.
 
 [Browse the publishing platform guides](Publishing-Platforms/).
