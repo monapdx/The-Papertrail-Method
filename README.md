@@ -1,4 +1,4 @@
- ## **The Papertrail Method**  
+ ## 𝐓𝐇𝐄 𝐏𝐀𝐏𝐄𝐑𝐓𝐑𝐀𝐈𝐋 𝐌𝐄𝐓𝐇𝐎𝐃
 
 <img src="https://raw.githubusercontent.com/monapdx/The-Papertrail-Method/refs/heads/main/Images/The%20Papertrail%20Method.png">
 
@@ -17,7 +17,7 @@ Readers discover the world and its characters by following the traces they leave
 ⫷ [𝐆𝐄𝐓 𝐒𝐓𝐀𝐑𝐓𝐄𝐃 𝐍𝐎𝐖](https://monapdx.github.io/The-Papertrail-Method/papertrail-organization-builder.html) ⫸
 
 
-## CONTENT TYPES
+## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒
 
 
 
@@ -43,7 +43,7 @@ Readers discover the world and its characters by following the traces they leave
 | **[CHARACTER](Content-Types/CHARACTER.md)**     | A character in a story                                                  | **[IDENTITY](Content-Categories/IDENTITY.md)**      | Anchors every artifact and communication to an established identity                    |
 | **[ORGANIZATION](Content-Types/ORGANIZATION.md)**  | The fictional organization that your story is told through              | **[IDENTITY](Content-Categories/IDENTITY.md)**      | The main storytelling engine for the entire method                                     |
 
-## CONTENT CATEGORIES
+## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐈𝐄𝐒
 
 
 | **CATEGORY**          | **CONTENT TYPES**                                                               |
@@ -56,7 +56,7 @@ Readers discover the world and its characters by following the traces they leave
 | **[ARTIFACT](Content-Categories/ARTIFACT.md)**      | **[BUSINESS CARD](Content-Types/BUSINESS%20CARD.md)**, **[DOCUMENT](Content-Types/DOCUMENT.md)**, **[FLOWCHART](Content-Types/FLOWCHART.md)**, **[SPREADSHEET](Content-Types/SPREADSHEET.md)**, **[MESSAGE](Content-Types/MESSAGE.md)**, **[RECEIPT](Content-Types/RECEIPT.md)**, **[CALL](Content-Types/CALL.md)** |
 |                       |                                                                                 |
 
-## EXAMPLES
+## 𝐄𝐗𝐀𝐌𝐏𝐋𝐄𝐒
 
 See how The Papertrail Method turns submissions, conversations, and organizational records into a story.
 
@@ -69,7 +69,7 @@ See how The Papertrail Method turns submissions, conversations, and organization
 
 [Browse all example files](Examples/).
 
-## PUBLISHING PLATFORMS
+## 𝐏𝐔𝐁𝐋𝐈𝐒𝐇𝐈𝐍𝐆 𝐏𝐋𝐀𝐓𝐅𝐎𝐑𝐌𝐒
 
 Explore ways to implement The Papertrail Method with online platforms, desktop software, and supporting tools.
 
