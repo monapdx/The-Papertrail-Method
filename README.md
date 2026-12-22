@@ -22,7 +22,7 @@ Readers discover the world and its characters by following the traces they leave
 
 
 
-| TYPE                  | DEFINITION                                                              | **CATEGORY**          | PURPOSE                                                                                |
+| 𝐓𝐘𝐏𝐄                  | 𝐃𝐄𝐅𝐈𝐍𝐈𝐓𝐈𝐎𝐍                                                              | 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐘          | 𝐏𝐔𝐑𝐏𝐎𝐒𝐄                                                                                |
 | --------------------- | ----------------------------------------------------------------------- | --------------------- | -------------------------------------------------------------------------------------- |
 | **[𝐄𝐏𝐈𝐒𝐎𝐃𝐄](Content-Types/EPISODE.md)**       | An installment in a show                                                | **[PUBLICATION](Content-Categories/PUBLICATION.md)**   | Provides the transcript for an episode's content                                       |
 | **[𝐅𝐎𝐑𝐌](Content-Types/FORM.md)**          | A web form with input fields + account destination                      | **[INTERACTIVE](Content-Categories/INTERACTIVE.md)**   | Collects information from someone                                                      |
@@ -46,7 +46,7 @@ Readers discover the world and its characters by following the traces they leave
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐈𝐄𝐒
 
 
-| **CATEGORY**          | **CONTENT TYPES**                                                               |
+| 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐘          | 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒                                                               |
 | --------------------- | ------------------------------------------------------------------------------- |
 | **[𝐏𝐔𝐁𝐋𝐈𝐂𝐀𝐓𝐈𝐎𝐍](Content-Categories/PUBLICATION.md)**   | **[ADVERTISEMENT](Content-Types/ADVERTISEMENT.md)**, **[EPISODE](Content-Types/EPISODE.md)**, **[INTERVIEW](Content-Types/INTERVIEW.md)**                       |
 | **[𝐂𝐎𝐌𝐌𝐔𝐍𝐈𝐂𝐀𝐓𝐈𝐎𝐍](Content-Categories/COMMUNICATION.md)** | **[CHAT](Content-Types/CHAT.md)**, **[EMAIL](Content-Types/EMAIL.md)**, **[SUBMISSION](Content-Types/SUBMISSION.md)**                                 |
