@@ -4,7 +4,7 @@
 
 ---
 
-<img src="Images/paper-plane.gif" alt="Paper plane" align="left" width="150">
+<img src="https://raw.githubusercontent.com/monapdx/The-Papertrail-Method/refs/heads/main/Images/paper-plane.gif" alt="Paper plane" align="left" width="150">
 
  _Build the system. Follow the paper trail._
 
@@ -14,7 +14,10 @@ The result is **systemic fiction**: storytelling through the workings of an imag
 
 Readers discover the world and its characters by following the traces they leave behind.
 
+<<<<<<< Updated upstream
 ⫷ [𝐆𝐄𝐓 𝐒𝐓𝐀𝐑𝐓𝐄𝐃 𝐍𝐎𝐖](https://monapdx.github.io/The-Papertrail-Method/papertrail-organization-builder.html) ⫸
+=======
+>>>>>>> Stashed changes
 
 
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒

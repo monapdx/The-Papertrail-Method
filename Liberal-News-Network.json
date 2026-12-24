@@ -1,0 +1,18 @@
+{
+  "name": "Liberal News Network",
+  "organizationType": "Podcast",
+  "description": "The Liberal News Network is a left-leaning news syndicate covering U.S. politics, government, business, and culture.",
+  "contentFormats": [
+    "Episodes (audio)"
+  ],
+  "staffRoles": [
+    "Host",
+    "Producer",
+    "Assistant"
+  ],
+  "audienceRole": "Listeners",
+  "interactionFormats": [
+    "Forms",
+    "Email"
+  ]
+}
