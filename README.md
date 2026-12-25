@@ -14,10 +14,9 @@ The result is **systemic fiction**: storytelling through the workings of an imag
 
 Readers discover the world and its characters by following the traces they leave behind.
 
-<<<<<<< Updated upstream
+
 ⫷ [𝐆𝐄𝐓 𝐒𝐓𝐀𝐑𝐓𝐄𝐃 𝐍𝐎𝐖](https://monapdx.github.io/The-Papertrail-Method/papertrail-organization-builder.html) ⫸
-=======
->>>>>>> Stashed changes
+
 
 
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒
