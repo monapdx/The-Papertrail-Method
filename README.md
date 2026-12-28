@@ -23,11 +23,11 @@ Readers discover the world and its characters by following the traces they leave
 
 | 𝐎𝐑𝐆𝐀𝐍𝐈𝐙𝐀𝐓𝐈𝐎𝐍 𝐓𝐘𝐏𝐄 | 𝐑𝐎𝐋𝐄𝐒 |
 | --- | --- |
-| **Corporation** | CEO, Salesperson, Manager |
-| **News Organization** | Journalist, Editor, Intern |
-| **Podcast** | Host, Producer, Assistant |
-| **Radio Station** | Host, Producer, Assistant |
-| **Non-Profit** | President, Organizer, Volunteer |
+| 𝐂𝐎𝐑𝐏𝐎𝐑𝐀𝐓𝐈𝐎𝐍 | CEO, Salesperson, Manager |
+| 𝐍𝐄𝐖𝐒 𝐎𝐑𝐆𝐀𝐍𝐈𝐙𝐀𝐓𝐈𝐎𝐍 | Journalist, Editor, Intern |
+| 𝐏𝐎𝐃𝐂𝐀𝐒𝐓 | Host, Producer, Assistant |
+| 𝐑𝐀𝐃𝐈𝐎 𝐒𝐓𝐀𝐓𝐈𝐎𝐍 | Host, Producer, Assistant |
+| 𝐍𝐎𝐍-𝐏𝐑𝐎𝐅𝐈𝐓 | President, Organizer, Volunteer |
 
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒
 
