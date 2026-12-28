@@ -26,7 +26,7 @@ Readers discover the world and its characters by following the traces they leave
 | **Corporation** | CEO, Salesperson, Manager |
 | **News Organization** | Journalist, Editor, Intern |
 | **Podcast** | Host, Producer, Assistant |
-| **Radio Station** | *Not yet specified* |
+| **Radio Station** | Host, Producer, Assistant |
 | **Non-Profit** | President, Organizer, Volunteer |
 
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒
