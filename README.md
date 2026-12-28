@@ -19,6 +19,16 @@ Readers discover the world and its characters by following the traces they leave
 
 
 
+## 𝐎𝐑𝐆𝐀𝐍𝐈𝐙𝐀𝐓𝐈𝐎𝐍 𝐓𝐘𝐏𝐄𝐒
+
+| 𝐎𝐑𝐆𝐀𝐍𝐈𝐙𝐀𝐓𝐈𝐎𝐍 𝐓𝐘𝐏𝐄 | 𝐑𝐎𝐋𝐄𝐒 |
+| --- | --- |
+| **Corporation** | CEO, Salesperson, Manager |
+| **News Organization** | Journalist, Editor, Intern |
+| **Podcast** | Host, Producer, Assistant |
+| **Radio Station** | *Not yet specified* |
+| **Non-Profit** | President, Organizer, Volunteer |
+
 ## 𝐂𝐎𝐍𝐓𝐄𝐍𝐓 𝐓𝐘𝐏𝐄𝐒
 
 
