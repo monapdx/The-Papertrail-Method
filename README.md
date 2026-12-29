@@ -14,10 +14,7 @@ The result is **systemic fiction**: storytelling through the workings of an imag
 
 Readers discover the world and its characters by following the traces they leave behind.
 
-
-⫷ [𝐆𝐄𝐓 𝐒𝐓𝐀𝐑𝐓𝐄𝐃 𝐍𝐎𝐖](https://monapdx.github.io/The-Papertrail-Method/papertrail-org-builder.html) ⫸
-
-
+<a href="https://monapdx.github.io/The-Papertrail-Method/papertrail-org-builder.html"><img alt="📁 Suggest Category" src="https://img.shields.io/badge/%F0%9F%9A%80%20GET%20STARTED-111111?style=for-the-badge" height="28" /></a>
 
 ## 𝐎𝐑𝐆𝐀𝐍𝐈𝐙𝐀𝐓𝐈𝐎𝐍 𝐓𝐘𝐏𝐄𝐒
 
