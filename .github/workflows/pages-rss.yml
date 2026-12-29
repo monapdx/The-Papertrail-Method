@@ -1,0 +1,82 @@
+name: Deploy static Pages site with RSS
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/configure-pages@v5
+      - name: Generate website RSS feed
+        env:
+          RSS_SITE: "https://monapdx.github.io/The-Papertrail-Method/"
+          RSS_URL: "https://monapdx.github.io/The-Papertrail-Method/rss.xml"
+          RSS_SOURCE: "."
+          RSS_PUBLISH: "."
+          RSS_TITLE: "The-Papertrail-Method — Website updates"
+        run: |
+          python3 - <<'PYTHON'
+          from datetime import datetime, timezone
+          from email.utils import format_datetime
+          from pathlib import Path
+          import os, re, subprocess
+          import xml.etree.ElementTree as ET
+          
+          site = os.environ["RSS_SITE"]
+          feed = os.environ["RSS_URL"]
+          source = os.environ["RSS_SOURCE"]
+          title = os.environ["RSS_TITLE"]
+          output = Path(os.environ["RSS_PUBLISH"]) / "rss.xml"
+          if not Path(source).is_dir():
+              raise SystemExit("Tracked content folder not found: " + source)
+          if not output.parent.is_dir():
+              raise SystemExit("Build the site first; published folder not found.")
+          atom = "http://www.w3.org/2005/Atom"
+          ET.register_namespace("atom", atom)
+          rss = ET.Element("rss", version="2.0")
+          channel = ET.SubElement(rss, "channel")
+          def add(parent, tag, value):
+              value = re.sub(r"[^\x09\x0a\x0d\x20-\ud7ff\ue000-\ufffd\U00010000-\U0010ffff]", "", value)
+              ET.SubElement(parent, tag).text = value
+          add(channel, "title", title)
+          add(channel, "link", site)
+          add(channel, "description", "Recent website updates")
+          add(channel, "lastBuildDate", format_datetime(datetime.now(timezone.utc)))
+          ET.SubElement(channel, "{" + atom + "}link", href=feed, rel="self", type="application/rss+xml")
+          raw = subprocess.check_output(["git", "log", "-z", "--first-parent", "-n", "30",
+              "--format=%H%x00%cI%x00%s", "--", source,
+              ":(top,exclude)" + output.as_posix(),
+              ":(top,exclude).github/workflows/pages-rss.yml"]).decode("utf-8", errors="replace")
+          parts = raw.rstrip("\x00").split("\x00") if raw else []
+          for i in range(0, len(parts), 3):
+              sha, date, subject = parts[i:i+3]
+              item = ET.SubElement(channel, "item")
+              add(item, "title", subject or "Website update")
+              add(item, "link", site)
+              add(item, "description", subject or "Website update")
+              ET.SubElement(item, "guid", isPermaLink="false").text = feed + "#" + sha
+              add(item, "pubDate", format_datetime(datetime.fromisoformat(date)))
+          ET.indent(rss)
+          ET.ElementTree(rss).write(output, encoding="utf-8", xml_declaration=True)
+          print("Generated", output)
+          PYTHON
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
